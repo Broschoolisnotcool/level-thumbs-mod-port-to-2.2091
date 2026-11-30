@@ -1,3 +1,6 @@
+# v2.6.2
+- Ported compatibility metadata to Geode 6.1.0 and Geometry Dash 2.2091.
+
 # v2.6.1
 - Fixed the error message for bans not showing the full message
 - Fixed Eclipse Menu integration not detecting certain mods

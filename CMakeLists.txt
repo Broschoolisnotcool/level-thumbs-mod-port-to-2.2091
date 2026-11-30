@@ -21,8 +21,8 @@ endif()
 
 add_subdirectory($ENV{GEODE_SDK} ${CMAKE_CURRENT_BINARY_DIR}/geode)
 
-# add argon 
-CPMAddPackage("gh:GlobedGD/argon@1.5.1")
+# Argon is required by the authentication code. Use the latest compatible release.
+CPMAddPackage("gh:GlobedGD/argon@1.5.2")
 target_link_libraries(${PROJECT_NAME} argon)
 
 # read version from mod.json and set as define
